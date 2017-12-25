@@ -14,3 +14,9 @@
 It is important that this is done. If you do not do this, **your GitHub commits and pulls will NOT work.**
 
 Once this step is done, you can begin to commit and pull changes to your GitHub repository and everything should work.
+
+# Playing the game
+
+1. Open up the _Scenes folder in the Project window and double-click start-room.unity
+
+2. Click the play button (the triangle) in the top center of your screen.
