@@ -2,6 +2,8 @@
 
 We imported a UI template off the internetz called 'Game Jam Menu Template'. So the UI scripts that we imported are in the template's Scripts directory, while the ones we created are in Assets/Scripts. Do not add any new scripts to the template scripts directory.
 
+For a basic understanding of how the project is set up, we recommend doing Unity's [roll-a-ball tutorial](https://unity3d.com/learn/tutorials/s/roll-ball-tutorial).
+
 # Classes
 
 ## Person
