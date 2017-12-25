@@ -1,6 +1,6 @@
 # Project Organization
 
-We imported a UI template off the internetz called 'Game Jam Menu Template'
+We imported a UI template off the internetz called 'Game Jam Menu Template'. So the UI scripts that we imported are in the template's Scripts directory, while the ones we created are in Assets/Scripts. Do not add any new scripts to the template scripts directory.
 
 # Classes
 
