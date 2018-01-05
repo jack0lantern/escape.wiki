@@ -6,6 +6,8 @@ For a basic understanding of how the project is set up, we recommend doing Unity
 
 # Classes
 
+The arrow represents a class extending another. Think as an 'is a' relationship, e.g. PlayerController is a Person.
+
 ## Person
 
 The Person class represents a person (duh). The only person in the game right now is the player, but the idea is that in the future, we may have more Persons, like Non-Player Characters who each have their own inventory and stuff. Might make this an abstract class later.
