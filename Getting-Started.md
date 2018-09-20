@@ -1,6 +1,6 @@
 (stolen in part from http://www.studica.com/blog/how-to-setup-github-with-unity-step-by-step-instructions)
 
-1. The version we're currently using is 2017.2.0f3. Click the download for 2017.2.0 from [here](https://unity3d.com/get-unity/download/archive).
+1. The version we're currently using is 2017.3.0f3. Click the download for 2017.3.0 from [here](https://unity3d.com/get-unity/download/archive).
 
 2. Clone this repository. You may need to install [git](https://git-scm.com/downloads) or the [Github client](https://desktop.github.com/) (recommended for people who haven't used git before) first, especially if you are on Windows.
 
